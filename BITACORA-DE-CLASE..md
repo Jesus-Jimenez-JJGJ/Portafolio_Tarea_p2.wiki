@@ -1,3 +1,6 @@
+# Bitacora
+
+
 Clase 1: Se explicó de qué trata la materia, los comandos básicos de directorio y se proporcionó el enlace del servidor de Discord. (Falte a esta clase)
 
 Clase 2: El profesor avizo que no podria llegar y cancelo clases.
